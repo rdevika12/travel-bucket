@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><b>Travel Bucket</b></title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+       body {
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 0;
+        padding: 20px;
+        font-style: italic;
+        background-color: whitesmoke;
+       }
+       .gallery{
+         display: grid;
+         gap: 15px;
+         grid-template-columns: repeat(4,1fr);
+       }
+       .gallery img{
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 10px;
+       }
+       .card{
+        background-color: aqua;
+        border: solid rgb(241, 129, 208);
+        padding: 15px;
+        border-radius: 15px;
+        max-width: 300px;
+        box-shadow:  rgb(117, 202, 117);
+        transition: transform 0.3s, border 0.3s;
+       }
+       .card img{
+        width:100%;
+        height:180px;
+        max-width: 300px;
+        object-fit: cover;
+        border-radius: 10px;
+       }
+       .card:hover{
+        transform: scale(1.05);
+        border: 3px solid orange;
+        box-shadow: 0 6px 12px rgb(228, 141, 12);
+       }
+       h1{
+         color:  rgb(37, 102, 243);
+         text-align: center;
+         background-color:  rgb(250, 160, 212);
+         border-bottom-left-radius: 20px;
+         border-bottom-right-radius: 20px;
+         margin-top: 0;
+         padding: 0;
+        }
+       h2{
+        color:  rgb(245, 36, 123);
+        text-align: center;
+        font-style: italic;
+       }
+       p{
+        color:blueviolet;
+       }
+       footer{
+        background:  rgb(245, 103, 126);
+        color: white;
+        padding:15px;
+        margin-top: 20px;
+        border-top-left-radius: 20px ;
+        border-bottom-right-radius: 20px;
+        text-align-last: center;
+       }
+       .social-icons {
+        display: flex;
+        gap: 15px;
+        margin-top: 30px;
+        justify-content: center;
+      }
+
+.social-icons a {
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  border-radius: 50%;
+  font-size: 28px;
+  text-decoration: none;
+  transition: 0.4s;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.facebook {
+        background: #3b5998;
+      }
+      .twitter {
+        background: #1da1f2;
+      }
+      .instagram {
+        background: radial-gradient(
+          circle at 30% 107%,
+          #fdf497 0%,
+          #fdf497 5%,
+          #fd5949 45%,
+          #d6249f 60%,
+          #285aeb 90%
+        );
+      }
+      .linkedin {
+        background: #0077b5;
+      }
+
+      .social-icons a:hover {
+        transform: scale(1.2);
+        box-shadow: 0 6px 12px rgba(105, 103, 103, 0.3);
+      }
+       
+       @media(max-width: 768px){
+        .gallery{
+            grid-template-columns: 1fr;
+        }
+       }
+
+    </style>
+</head>
+<body>
+    <h1>My travel Bucket List</h1>
+    <div class="gallery">
+        <div class="card">
+            <img src="image1.jpg" alt="Taj Mahal">
+            <h2>Taj Mahal, India</h2>
+            <p>Experience  the sunrise at one of the Seven Wonders of the World.</p>
+        </div>
+        <div class="card">
+            <img src="image2.jpg" alt="Eiffel Tower">
+            <h2>Effiel Tower, Paris</h2>
+            <p>One of the most visited monuments in the world.Beautiful light sows at night.Height 330meters.</p>
+        </div>
+        <div class="card">
+            <img src="image3.jpg" alt="Kyoto">
+            <h2>Kyoto, Japan</h2>
+            <p>Walk under pink cherry blossoms near ancient temples.</p>
+        </div>
+        <div class="card">
+            <img src="image5.jpg" alt="Shalimar">
+            <h2>Shalimar Flower, Mumbai</h2>
+            <p>A famous for fresh roses, lilies, orchids, and seasonal blooms.</p>
+        </div>
+        <footer>
+            <p>Dream.  Travel. Explore.</p>
+        </footer>
+        <div class="social-icons">
+    <a href="https://facebook.com" class="facebook" target="_blank">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+    <a href="https://twitter.com" class="twitter" target="_blank">
+      <i class="fab fa-twitter"></i>
+    </a>
+    <a href="https://www.instagram.com/silentgirl579/" class="instagram" target="_blank">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://linkedin.com" class="linkedin" target="_blank">
+      <i class="fab fa-linkedin-in"></i>
+    </a>
+  </div>
+        
+        </div>
+    
+</body>
+</html>
